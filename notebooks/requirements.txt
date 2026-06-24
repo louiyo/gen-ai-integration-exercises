@@ -1,0 +1,24 @@
+# Dépendances Python pour les TPs GenAI Tech Integration
+# Installation : pip install -r requirements.txt
+#
+# Module 2 : requests + python-dotenv suffisent
+# Module 3+ : openai également requis (api_calls.py)
+# Module 5 : sqlite-vec + numpy
+
+# Appels HTTP (approche bas niveau) — Module 2
+requests>=2.31.0
+
+# SDK OpenAI et clients compatibles (OpenRouter, etc.) — Modules 3+
+openai>=2.0.0
+
+# Chargement des variables d'environnement depuis .env — Tous modules
+python-dotenv>=1.0.0
+
+# Index vectoriel embarqué SQLite — Module 5
+sqlite-vec>=0.1.0
+
+# Calcul vectoriel — Module 5
+numpy>=1.24.0
+
+# Kernel Jupyter pour exécuter les notebooks — Tous modules
+ipykernel>=6.0.0
